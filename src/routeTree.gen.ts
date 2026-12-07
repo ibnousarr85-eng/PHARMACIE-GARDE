@@ -18,6 +18,8 @@ import { Route as MedicamentsIndexRouteImport } from './routes/medicaments.index
 import { Route as MedicamentsIdRouteImport } from './routes/medicaments.$id'
 import { Route as PharmaciesIndexRouteImport } from './routes/pharmacies.index'
 import { Route as PharmaciesIdRouteImport } from './routes/pharmacies.$id'
+import { Route as AuthenticatedAdminDemandesRouteImport } from './routes/_authenticated/admin.demandes'
+import { Route as AuthenticatedAdminPharmaciesRouteImport } from './routes/_authenticated/admin.pharmacies'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -64,38 +66,56 @@ const PharmaciesIdRoute = PharmaciesIdRouteImport.update({
   path: '/pharmacies/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AuthenticatedAdminDemandesRoute =
+  AuthenticatedAdminDemandesRouteImport.update({
+    id: '/demandes',
+    path: '/demandes',
+    getParentRoute: () => AuthenticatedAdminRoute,
+  } as any)
+const AuthenticatedAdminPharmaciesRoute =
+  AuthenticatedAdminPharmaciesRouteImport.update({
+    id: '/pharmacies',
+    path: '/pharmacies',
+    getParentRoute: () => AuthenticatedAdminRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/auth': typeof AuthRoute
-  '/admin': typeof AuthenticatedAdminRoute
+  '/admin': typeof AuthenticatedAdminRouteWithChildren
   '/espace-pharmacien': typeof AuthenticatedEspacePharmacienRoute
   '/medicaments/$id': typeof MedicamentsIdRoute
   '/pharmacies/$id': typeof PharmaciesIdRoute
   '/medicaments/': typeof MedicamentsIndexRoute
   '/pharmacies/': typeof PharmaciesIndexRoute
+  '/admin/demandes': typeof AuthenticatedAdminDemandesRoute
+  '/admin/pharmacies': typeof AuthenticatedAdminPharmaciesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/auth': typeof AuthRoute
-  '/admin': typeof AuthenticatedAdminRoute
+  '/admin': typeof AuthenticatedAdminRouteWithChildren
   '/espace-pharmacien': typeof AuthenticatedEspacePharmacienRoute
   '/medicaments/$id': typeof MedicamentsIdRoute
   '/pharmacies/$id': typeof PharmaciesIdRoute
   '/medicaments': typeof MedicamentsIndexRoute
   '/pharmacies': typeof PharmaciesIndexRoute
+  '/admin/demandes': typeof AuthenticatedAdminDemandesRoute
+  '/admin/pharmacies': typeof AuthenticatedAdminPharmaciesRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
   '/auth': typeof AuthRoute
-  '/_authenticated/admin': typeof AuthenticatedAdminRoute
+  '/_authenticated/admin': typeof AuthenticatedAdminRouteWithChildren
   '/_authenticated/espace-pharmacien': typeof AuthenticatedEspacePharmacienRoute
   '/medicaments/$id': typeof MedicamentsIdRoute
   '/pharmacies/$id': typeof PharmaciesIdRoute
   '/medicaments/': typeof MedicamentsIndexRoute
   '/pharmacies/': typeof PharmaciesIndexRoute
+  '/_authenticated/admin/demandes': typeof AuthenticatedAdminDemandesRoute
+  '/_authenticated/admin/pharmacies': typeof AuthenticatedAdminPharmaciesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -108,6 +128,8 @@ export interface FileRouteTypes {
     | '/pharmacies/$id'
     | '/medicaments/'
     | '/pharmacies/'
+    | '/admin/demandes'
+    | '/admin/pharmacies'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -118,6 +140,8 @@ export interface FileRouteTypes {
     | '/pharmacies/$id'
     | '/medicaments'
     | '/pharmacies'
+    | '/admin/demandes'
+    | '/admin/pharmacies'
   id:
     | '__root__'
     | '/'
@@ -129,6 +153,8 @@ export interface FileRouteTypes {
     | '/pharmacies/$id'
     | '/medicaments/'
     | '/pharmacies/'
+    | '/_authenticated/admin/demandes'
+    | '/_authenticated/admin/pharmacies'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -206,16 +232,43 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PharmaciesIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/_authenticated/admin/demandes': {
+      id: '/_authenticated/admin/demandes'
+      path: '/demandes'
+      fullPath: '/admin/demandes'
+      preLoaderRoute: typeof AuthenticatedAdminDemandesRouteImport
+      parentRoute: typeof AuthenticatedAdminRoute
+    }
+    '/_authenticated/admin/pharmacies': {
+      id: '/_authenticated/admin/pharmacies'
+      path: '/pharmacies'
+      fullPath: '/admin/pharmacies'
+      preLoaderRoute: typeof AuthenticatedAdminPharmaciesRouteImport
+      parentRoute: typeof AuthenticatedAdminRoute
+    }
   }
 }
 
+interface AuthenticatedAdminRouteChildren {
+  AuthenticatedAdminDemandesRoute: typeof AuthenticatedAdminDemandesRoute
+  AuthenticatedAdminPharmaciesRoute: typeof AuthenticatedAdminPharmaciesRoute
+}
+
+const AuthenticatedAdminRouteChildren: AuthenticatedAdminRouteChildren = {
+  AuthenticatedAdminDemandesRoute: AuthenticatedAdminDemandesRoute,
+  AuthenticatedAdminPharmaciesRoute: AuthenticatedAdminPharmaciesRoute,
+}
+
+const AuthenticatedAdminRouteWithChildren =
+  AuthenticatedAdminRoute._addFileChildren(AuthenticatedAdminRouteChildren)
+
 interface AuthenticatedRouteRouteChildren {
-  AuthenticatedAdminRoute: typeof AuthenticatedAdminRoute
+  AuthenticatedAdminRoute: typeof AuthenticatedAdminRouteWithChildren
   AuthenticatedEspacePharmacienRoute: typeof AuthenticatedEspacePharmacienRoute
 }
 
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
-  AuthenticatedAdminRoute: AuthenticatedAdminRoute,
+  AuthenticatedAdminRoute: AuthenticatedAdminRouteWithChildren,
   AuthenticatedEspacePharmacienRoute: AuthenticatedEspacePharmacienRoute,
 }
 
