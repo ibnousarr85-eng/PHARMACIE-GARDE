@@ -29,6 +29,7 @@ export type Database = {
           starts_at: string
           validation_status: string
         }
+        ComputedFields: never
         Insert: {
           checked_at?: string | null
           duty_hours?: string | null
@@ -78,6 +79,7 @@ export type Database = {
           name: string
           package: string | null
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           created_at?: string
@@ -128,6 +130,7 @@ export type Database = {
           updated_at: string
           validation_status: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           checked_at?: string | null
@@ -192,6 +195,7 @@ export type Database = {
           quantity: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           medicine_id: string
           pharmacy_id: string
@@ -232,8 +236,9 @@ export type Database = {
           region: string
           source: string
         }
+        ComputedFields: never
         Insert: {
-          boundary?: unknown
+          boundary?: never
           boundary_geojson: string
           code: string
           department: string
@@ -241,7 +246,7 @@ export type Database = {
           source?: string
         }
         Update: {
-          boundary?: unknown
+          boundary?: never
           boundary_geojson?: string
           code?: string
           department?: string
@@ -272,6 +277,7 @@ export type Database = {
           source_url: string | null
           validation_status: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           checked_at?: string | null
@@ -344,6 +350,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           admin_note?: string | null
@@ -400,6 +407,7 @@ export type Database = {
           quantity: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           medicine_id: string
           pharmacy_id: string
@@ -437,6 +445,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
@@ -605,7 +614,7 @@ export type Database = {
         }[]
       }
       pharmacy_geographic_options: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           city: string
           department: string
