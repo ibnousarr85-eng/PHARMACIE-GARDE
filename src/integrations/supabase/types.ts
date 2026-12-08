@@ -21,6 +21,7 @@ export type Database = {
           ends_at: string
           evidence_key: string
           id: string
+          kind: string
           note: string | null
           pharmacy_id: string
           published_hours: string | null
@@ -36,6 +37,7 @@ export type Database = {
           ends_at: string
           evidence_key: string
           id?: string
+          kind?: string
           note?: string | null
           pharmacy_id: string
           published_hours?: string | null
@@ -50,6 +52,7 @@ export type Database = {
           ends_at?: string
           evidence_key?: string
           id?: string
+          kind?: string
           note?: string | null
           pharmacy_id?: string
           published_hours?: string | null
@@ -115,6 +118,7 @@ export type Database = {
           habitual_hours: string | null
           id: string
           information_source: string | null
+          is_active: boolean
           is_on_duty: boolean
           lat: number
           lng: number
@@ -143,6 +147,7 @@ export type Database = {
           habitual_hours?: string | null
           id?: string
           information_source?: string | null
+          is_active?: boolean
           is_on_duty?: boolean
           lat: number
           lng: number
@@ -170,6 +175,7 @@ export type Database = {
           habitual_hours?: string | null
           id?: string
           information_source?: string | null
+          is_active?: boolean
           is_on_duty?: boolean
           lat?: number
           lng?: number
@@ -330,6 +336,48 @@ export type Database = {
           },
         ]
       }
+      pharmacy_duty_schedules: {
+        Row: {
+          created_at: string
+          end_time: string
+          id: string
+          is_demo: boolean
+          note: string | null
+          pharmacy_id: string
+          start_time: string
+          weekday: number
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          end_time: string
+          id?: string
+          is_demo?: boolean
+          note?: string | null
+          pharmacy_id: string
+          start_time: string
+          weekday: number
+        }
+        Update: {
+          created_at?: string
+          end_time?: string
+          id?: string
+          is_demo?: boolean
+          note?: string | null
+          pharmacy_id?: string
+          start_time?: string
+          weekday?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "pharmacy_duty_schedules_pharmacy_id_fkey"
+            columns: ["pharmacy_id"]
+            isOneToOne: false
+            referencedRelation: "pharmacies"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       pharmacy_requests: {
         Row: {
           address: string | null
@@ -439,6 +487,66 @@ export type Database = {
           },
         ]
       }
+      support_requests: {
+        Row: {
+          admin_note: string | null
+          category: string
+          contact: string | null
+          created_at: string
+          description: string
+          handled_at: string | null
+          handled_by: string | null
+          id: string
+          pharmacy_id: string | null
+          proposed: Json | null
+          request_type: string
+          requester_name: string
+          status: string
+          user_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          admin_note?: string | null
+          category: string
+          contact?: string | null
+          created_at?: string
+          description: string
+          handled_at?: string | null
+          handled_by?: string | null
+          id?: string
+          pharmacy_id?: string | null
+          proposed?: Json | null
+          request_type: string
+          requester_name: string
+          status?: string
+          user_id?: string | null
+        }
+        Update: {
+          admin_note?: string | null
+          category?: string
+          contact?: string | null
+          created_at?: string
+          description?: string
+          handled_at?: string | null
+          handled_by?: string | null
+          id?: string
+          pharmacy_id?: string | null
+          proposed?: Json | null
+          request_type?: string
+          requester_name?: string
+          status?: string
+          user_id?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "support_requests_pharmacy_id_fkey"
+            columns: ["pharmacy_id"]
+            isOneToOne: false
+            referencedRelation: "pharmacies"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       user_roles: {
         Row: {
           id: string
@@ -463,8 +571,23 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      admin_delete_duty: { Args: { p_id: string }; Returns: undefined }
+      admin_delete_pharmacy: { Args: { p_id: string }; Returns: undefined }
       admin_save_directory: {
         Args: { p_data: Json; p_id: string }
+        Returns: string
+      }
+      admin_save_duty: {
+        Args: {
+          p_duty_hours: string
+          p_ends_at: string
+          p_id: string
+          p_kind: string
+          p_pharmacy_id: string
+          p_source: string
+          p_starts_at: string
+          p_status: string
+        }
         Returns: string
       }
       admin_save_rotation: {

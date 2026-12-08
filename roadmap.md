@@ -33,3 +33,13 @@
 - [ ] Verify admin edits end-to-end and read back through public filters — waiting on an authorized admin account; none exists yet
 - [ ] Make Ibnou's account an admin — account identified, waiting on explicit approval to grant administrator access
 - [ ] End-to-end test of the pharmacist space — waiting on a real pharmacist account (sign-up needs e-mail confirmation)
+
+## Admin space mission (8 Dec 2026) — in progress, paused: out of credits
+- [x] Reference state: 35 pharmacies on duty on 8 Dec (public duty logic unchanged)
+- [x] Admin role granted to ibnousarr85@gmail.com
+- [x] Database: active/inactive, delete, duty kinds (régulière/exceptionnelle), habitual duty days, user requests table
+- [x] Admin Pharmacies page (table, filters, pagination, completeness, detail panel, add/edit/delete) and Gardes page (table, filters, CRUD, habitual days)
+- [ ] Fix typecheck errors, then verify in browser
+- [ ] Demandes centre for user requests + public "Signaler / Proposer" form
+- [ ] Admin login page, top bar with profile, Admin link in public tabs
+- [ ] Public cards: open/closed status, duty dates; completeness report
