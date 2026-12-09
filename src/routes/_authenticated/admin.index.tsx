@@ -24,7 +24,7 @@ function Dashboard() {
       <Kpi label="Pharmacies actives" value={d.total} note={`${d.zones} villes couvertes`} />
       <Kpi label="Actuellement de garde" value={d.onDuty} note="Date de fin non dépassée" />
       <Kpi label="Taux de joignabilité" value={`${d.reachable} %`} note="Fiches avec numéro" />
-      <Kpi label="Demandes en attente" value={d.pendingCount} note="Inscriptions de pharmaciens" />
+      <Kpi label="Demandes en attente" value={d.pendingCount} note="Utilisateurs et pharmaciens à traiter" />
     </div>
     <div className="mt-6 grid gap-4 md:grid-cols-2">
       <Panel title="Rotations qui expirent bientôt">

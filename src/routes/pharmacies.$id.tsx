@@ -1,3 +1,5 @@
+import { openNow } from "@/lib/admin-directory";
+import { SupportRequestForm } from "@/components/garde/SupportRequestForm";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { useQuery } from "@tanstack/react-query";
 import { BadgeCheck, Clock, Info, Map, MapPin, Phone, Pill } from "lucide-react";
@@ -52,6 +54,7 @@ function PharmacyDetail() {
   const demoStock = useQuery({ ...demoPharmacyStockQuery(p.id), enabled: demo });
   const { data: stock } = useQuery(pharmacyStockQuery(p.id));
   const hours = formatHours(p.opening_hours);
+  const opened = openNow(p.habitual_hours || p.opening_hours);
   const d = 0.006;
   const mapSrc = `https://www.openstreetmap.org/export/embed.html?bbox=${p.lng - d},${p.lat - d},${p.lng + d},${p.lat + d}&layer=mapnik&marker=${p.lat},${p.lng}`;
   const available = (stock ?? []).filter((s) => s.quantity > 0);
@@ -90,7 +93,9 @@ function PharmacyDetail() {
         {p.name}
       </h1>
       <p className="mb-4 font-semibold text-foreground/85">Informations sur la pharmacie</p>
+      <p className="mb-3 text-sm font-semibold text-muted-foreground">{opened === null ? "Ouverture : non renseignée" : opened ? "Ouverte actuellement" : "Fermée actuellement"}</p>
       {demo && <DemoNotice />}
+      <SupportRequestForm pharmacyId={p.id} />
 
       {p.managed && (
         <p className="mb-3 flex items-center gap-2 text-sm font-semibold text-success">

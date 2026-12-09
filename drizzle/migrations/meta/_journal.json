@@ -64,6 +64,13 @@
       "when": 1796737350331,
       "tag": "0008_admin_space_management",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1796774918075,
+      "tag": "0009_validate_complete_admin_directory",
+      "breakpoints": true
     }
   ]
 }

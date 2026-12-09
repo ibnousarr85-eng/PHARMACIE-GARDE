@@ -1,3 +1,4 @@
+import { openNow } from "@/lib/admin-directory";
 import { Link } from "@tanstack/react-router";
 import { Clock, MapPin, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -11,6 +12,7 @@ type Props = {
   phone: string | null;
   opening_hours?: string | null;
   on_duty: boolean;
+  on_duty_until?: string | null;
   distance_km: number;
   extra?: React.ReactNode;
   demo?: boolean;
@@ -18,6 +20,7 @@ type Props = {
 
 export function PharmacyCard(p: Props) {
   const hours = formatHours(p.opening_hours);
+  const opened = openNow(p.opening_hours);
   return (
     <article className="flex h-full flex-col rounded-3xl border border-border bg-card p-5 shadow-[var(--shadow-card)]">
       <div className="flex items-start justify-between gap-3">
@@ -32,10 +35,12 @@ export function PharmacyCard(p: Props) {
           </span>
         )}
       </div>
+      <p className={`mt-2 text-xs font-semibold ${opened === true ? "text-success" : "text-muted-foreground"}`}>{opened === null ? "Ouverture : non renseignée" : opened ? "Ouverte actuellement" : "Fermée actuellement"}</p>
+      {p.on_duty && p.on_duty_until && <p className="mt-1 text-xs text-muted-foreground">Garde jusqu’au {new Date(Date.parse(p.on_duty_until) - 1).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "Africa/Dakar" })}</p>}
       <ul className="mt-3 space-y-1.5 text-[15px] text-muted-foreground">
         <li className="flex items-start gap-2">
           <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-destructive" />
-          <span>{p.address || p.city || "Sénégal"}</span>
+          <span>{[p.address, p.city].filter(Boolean).join(", ") || "Adresse non renseignée"}</span>
         </li>
         <li className="flex items-start gap-2">
           <Clock className="mt-0.5 h-4 w-4 shrink-0" />

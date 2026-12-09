@@ -37,7 +37,8 @@ function AdminLayout() {
   const signOut = async () => {
     await qc.cancelQueries();
     qc.clear();
-    await supabase.auth.signOut();
+    const { error } = await supabase.auth.signOut();
+    if (error) { window.alert("Déconnexion impossible. Réessayez."); return; }
     navigate({ to: "/", replace: true });
   };
 
@@ -87,7 +88,7 @@ function AdminLayout() {
         </div>
       </aside>
       <main className="min-w-0 flex-1 px-5 py-6 md:px-10 md:py-8">
-        <div className="mx-auto max-w-6xl"><Outlet /></div>
+        <div className="mx-auto max-w-6xl"><header className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-border bg-card px-4 py-3"><Link to="/" className="text-sm font-semibold text-primary">Retour à l’application</Link><div className="flex min-w-0 items-center gap-3"><span className="max-w-48 truncate text-sm text-muted-foreground">{user.email}</span><button onClick={signOut} className="inline-flex items-center gap-1 text-sm font-semibold text-destructive"><LogOut className="h-4 w-4" />Déconnexion</button></div></header><Outlet /></div>
         <button onClick={signOut} className="mt-8 flex w-full items-center justify-center gap-2 rounded-2xl border border-destructive/40 py-3 text-sm font-bold text-destructive md:hidden">
           <LogOut className="h-4 w-4" /> Se déconnecter
         </button>

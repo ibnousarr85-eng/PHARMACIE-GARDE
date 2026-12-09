@@ -1,5 +1,5 @@
 import { Link, useRouter, useRouterState } from "@tanstack/react-router";
-import { ChevronLeft, Home, Pill, Plus, Store, Building2 } from "lucide-react";
+import { ChevronLeft, Home, Pill, Plus, Store, Building2, ShieldCheck } from "lucide-react";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
@@ -174,7 +174,7 @@ export function AppShell({
         <header className="relative z-20 px-5 pt-8 md:sticky md:top-0 md:border-b md:border-border/60 md:bg-background/80 md:px-8 md:py-4 md:backdrop-blur">
           <div className="mx-auto flex w-full items-center justify-between gap-6 md:max-w-6xl">
             <BrandHeader />
-            <TopNav />
+            <div className="flex flex-col items-end gap-2"><Link to="/admin" className="inline-flex items-center gap-1 rounded-full border border-primary/20 bg-card px-3 py-2 text-xs font-semibold text-primary"><ShieldCheck className="h-4 w-4" />Admin</Link><TopNav /></div>
           </div>
         </header>
 

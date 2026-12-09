@@ -1,3 +1,4 @@
+import { SupportRequestForm } from "@/components/garde/SupportRequestForm";
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useQuery, useSuspenseQuery } from "@tanstack/react-query";
 import { useEffect, useState } from "react";
@@ -93,6 +94,7 @@ function PharmaciesPage() {
   return (
     <AppShell>
       <BackLink to="/" />
+      <SupportRequestForm />
       <h1 className="mb-5 mt-3 text-[30px] font-extrabold tracking-tight text-foreground md:text-4xl">
         Trouver une pharmacie
       </h1>

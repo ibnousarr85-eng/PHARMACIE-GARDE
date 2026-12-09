@@ -1,3 +1,4 @@
+import { dailyOpenNow } from "@/lib/opening-hours";
 import { activeDuty, type DutyPeriod } from "@/lib/duty";
 
 export const NR = "Non renseigné";
@@ -46,15 +47,7 @@ export const weekdayOf = (iso: string) => (new Date(iso).getUTCDay() || 7);
  * Returns null when the text cannot be read reliably (never guesses).
  */
 export function openNow(hours: string | null | undefined, at = new Date()): boolean | null {
-  if (!hours) return null;
-  const h = hours.toLowerCase();
-  if (/24\s*h?\s*\/\s*24|24h\s*sur\s*24/.test(h)) return true;
-  const ranges = [...h.matchAll(/(\d{1,2})\s*h\s*(\d{2})?\s*(?:-|–|à|a)\s*(\d{1,2})\s*h\s*(\d{2})?/g)];
-  if (ranges.length !== 1) return null;
-  const [, sh, sm, eh, em] = ranges[0]!;
-  const start = Number(sh) * 60 + Number(sm ?? 0), end = Number(eh) * 60 + Number(em ?? 0);
-  const now = at.getUTCHours() * 60 + at.getUTCMinutes();
-  return end > start ? now >= start && now < end : now >= start || now < end;
+  return dailyOpenNow(hours, at);
 }
 
 export const REQUEST_CATEGORIES = {

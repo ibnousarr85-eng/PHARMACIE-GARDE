@@ -3,6 +3,7 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
 import { toast } from "sonner";
 import { Check, Loader2, MapPin, X } from "lucide-react";
+import { AdminSupportRequests } from "@/components/garde/AdminSupportRequests";
 import { Chip } from "@/components/garde/SearchInput";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -17,14 +18,18 @@ const STATUS_LABEL: Record<Status, string> = { pending: "En attente", approved: 
 
 export function AdminRequests() {
   const [status, setStatus] = useState<Status>("pending");
+  const [tab, setTab] = useState<"public" | "pharmacists">("public");
   return (
     <>
+      <div className="mb-4 flex gap-2"><Chip active={tab === "public"} onClick={() => setTab("public")}>Demandes des utilisateurs</Chip><Chip active={tab === "pharmacists"} onClick={() => setTab("pharmacists")}>Inscriptions de pharmaciens</Chip></div>
+      {tab === "public" ? <AdminSupportRequests /> : <>
       <div className="mb-4 flex gap-2 overflow-x-auto pb-1">
         {(Object.keys(STATUS_LABEL) as Status[]).map((s) => (
           <Chip key={s} active={status === s} onClick={() => setStatus(s)}>{STATUS_LABEL[s]}</Chip>
         ))}
       </div>
       <RequestList status={status} />
+      </>}
     </>
   );
 }

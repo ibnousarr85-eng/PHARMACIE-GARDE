@@ -44,21 +44,22 @@ export const adminDashboardQuery = queryOptions({
   refetchInterval: 60_000,
   queryFn: async () => {
     const now = new Date().toISOString();
-    const [rows, rotations, requests, medicines, stock] = await Promise.all([
+    const [rows, rotations, requests, support, medicines, stock] = await Promise.all([
       allPharmacies(),
       supabase.from("duty_rotations").select("id,ends_at,pharmacy:pharmacies(id,name,city)").in("validation_status", ["source_checked", "validated"]).lte("starts_at", now).gt("ends_at", now).order("ends_at"),
       supabase.from("pharmacy_requests").select("id,name,created_at,pharmacy_id,pharmacy:pharmacies(name)", { count: "exact" }).eq("status", "pending").order("created_at").limit(3),
+      supabase.from("support_requests").select("id", { count: "exact", head: true }).in("status", ["pending", "in_progress"]),
       supabase.from("medicines").select("id", { count: "exact", head: true }),
       supabase.from("pharmacy_stock").select("pharmacy_id").gt("quantity", 0),
     ]);
-    for (const r of [rotations, requests, medicines, stock]) if (r.error) throw r.error;
+    for (const r of [rotations, requests, support, medicines, stock]) if (r.error) throw r.error;
     const active = new Map<string, { name: string; city: string | null; ends_at: string }>();
     for (const r of rotations.data ?? []) if (r.pharmacy && !active.has(r.pharmacy.id)) active.set(r.pharmacy.id, { name: r.pharmacy.name, city: r.pharmacy.city, ends_at: r.ends_at });
     return {
       ...summarizeDirectory(rows),
       onDuty: active.size,
       expiring: [...active.values()],
-      pendingCount: requests.count ?? 0,
+      pendingCount: (requests.count ?? 0) + (support.count ?? 0),
       pending: requests.data ?? [],
       medicines: medicines.count ?? 0,
       stockedPharmacies: new Set((stock.data ?? []).map((s) => s.pharmacy_id)).size,
