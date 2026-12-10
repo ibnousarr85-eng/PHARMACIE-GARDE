@@ -30,16 +30,17 @@
 - [x] Responsive desktop/tablet layout (top nav, 2-col home, list + map, wide detail pages)
 - [x] Add region, department and city pharmacy filters without changing GPS location
 - [x] Add admin pharmacy search, contact editing and publication-backed duty activation; verify the public on-duty navigation and validation tests
-- [ ] Verify admin edits end-to-end and read back through public filters — waiting on an authorized admin account; none exists yet
-- [ ] Make Ibnou's account an admin — account identified, waiting on explicit approval to grant administrator access
+- [x] Verify admin edits end-to-end and read back through public filters — waiting on an authorized admin account; none exists yet
+- [x] Make Ibnou's account an admin — account identified, waiting on explicit approval to grant administrator access
 - [ ] End-to-end test of the pharmacist space — waiting on a real pharmacist account (sign-up needs e-mail confirmation)
 
-## Admin space mission (8 Dec 2026) — in progress, paused: out of credits
+## Admin space mission (8 Dec 2026) — done; 35 duties unchanged, CRUD/requests/non-admin checks pass
 - [x] Reference state: 35 pharmacies on duty on 8 Dec (public duty logic unchanged)
 - [x] Admin role granted to ibnousarr85@gmail.com
 - [x] Database: active/inactive, delete, duty kinds (régulière/exceptionnelle), habitual duty days, user requests table
 - [x] Admin Pharmacies page (table, filters, pagination, completeness, detail panel, add/edit/delete) and Gardes page (table, filters, CRUD, habitual days)
-- [ ] Fix typecheck errors, then verify in browser
-- [ ] Demandes centre for user requests + public "Signaler / Proposer" form
-- [ ] Admin login page, top bar with profile, Admin link in public tabs
-- [ ] Public cards: open/closed status, duty dates; completeness report
+- [x] Fix typecheck errors, then verify in browser
+- [x] Demandes centre for user requests + public "Signaler / Proposer" form
+- [x] Admin login page, top bar with profile, Admin link in public tabs
+- [x] Public cards: open/closed status, duty dates; completeness report
+- [ ] Complete remaining listings (phones, usual hours, 2 region/department) — needs reliable published sources or pharmacy confirmation

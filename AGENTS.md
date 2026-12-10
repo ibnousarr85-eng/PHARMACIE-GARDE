@@ -27,3 +27,5 @@
 - Interactive maps use Leaflet imported dynamically inside effects (`PharmacyMap`) and mounted only at md+, so SSR never evaluates it.
 - One-off duty imports use privileged data-query tools and replayable SQL scripts with audited UUID plus accent/case-insensitive name and city guards; leave unresolved identities unchanged to prevent cross-city updates.
 - Permanent directory evidence is stored separately from duty_rotations; imported conversation claims remain unverified candidates, and only uniquely matched pharmacies with exact existing coordinates can be linked. Rotations use dated source evidence and never populate habitual hours.
+- Public user requests live in `support_requests` (anonymous insert-only, admin read/update via RLS + trigger-locked content), separate from pharmacist `pharmacy_requests`, so visitor reports never edit listings automatically.
+- Open/closed status uses only unambiguous daily ranges (`src/lib/opening-hours.ts`) and shows unknown otherwise.
