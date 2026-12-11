@@ -8,8 +8,10 @@ export function telHref(phone: string) {
   return `tel:${phone.replace(/[^\d+]/g, "")}`;
 }
 
-export function directionsHref(lat: number, lng: number) {
-  return `https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}`;
+export function directionsHref(lat: number, lng: number, origin?: { lat: number; lng: number } | null, mode: "driving" | "walking" | "transit" = "driving") {
+  const params = new URLSearchParams({ api: "1", destination: `${lat},${lng}`, travelmode: mode, dir_action: "navigate" });
+  if (origin) params.set("origin", `${origin.lat},${origin.lng}`);
+  return `https://www.google.com/maps/dir/?${params}`;
 }
 
 const DAYS: Record<string, string> = {

@@ -11,6 +11,8 @@ import { directionsHref, formatDateTime, formatHours, telHref } from "@/lib/form
 import { z } from "zod";
 import { DemoNotice } from "@/components/garde/DemoNotice";
 import { demoPharmacyStockQuery } from "@/lib/demo-stock";
+import { Itinerary } from "@/components/garde/Itinerary";
+import { useUserLocation } from "@/lib/location";
 
 export const Route = createFileRoute("/pharmacies/$id")({
   validateSearch: z.object({ demo: z.boolean().default(true) }),
@@ -50,6 +52,7 @@ export const Route = createFileRoute("/pharmacies/$id")({
 
 function PharmacyDetail() {
   const p = Route.useLoaderData();
+  const { location } = useUserLocation();
   const { demo } = Route.useSearch();
   const demoStock = useQuery({ ...demoPharmacyStockQuery(p.id), enabled: demo });
   const { data: stock } = useQuery(pharmacyStockQuery(p.id));
@@ -79,7 +82,7 @@ function PharmacyDetail() {
         size="lg"
         className="h-14 w-full rounded-2xl border-primary text-lg font-bold text-primary"
       >
-        <a href={directionsHref(p.lat, p.lng)} target="_blank" rel="noreferrer">
+        <a href={directionsHref(p.lat, p.lng, location)} target="_blank" rel="noreferrer">
           Itinéraire
         </a>
       </Button>
@@ -151,6 +154,7 @@ function PharmacyDetail() {
             />
           </div>
           <div className="hidden md:block">{actions}</div>
+          <Itinerary lat={p.lat} lng={p.lng} name={p.name} />
         </div>
 
         <div className="rounded-2xl border border-border bg-card p-4 md:col-start-1 md:row-start-2 md:p-5">

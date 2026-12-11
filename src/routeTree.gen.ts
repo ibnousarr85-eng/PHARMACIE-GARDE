@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
 import { Route as AdminConnexionRouteImport } from './routes/admin-connexion'
 import { Route as AuthRouteImport } from './routes/auth'
+import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as AuthenticatedAdminRouteImport } from './routes/_authenticated/admin'
 import { Route as AuthenticatedEspacePharmacienRouteImport } from './routes/_authenticated/espace-pharmacien'
 import { Route as MedicamentsIndexRouteImport } from './routes/medicaments.index'
@@ -41,6 +42,11 @@ const AdminConnexionRoute = AdminConnexionRouteImport.update({
 const AuthRoute = AuthRouteImport.update({
   id: '/auth',
   path: '/auth',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResetPasswordRoute = ResetPasswordRouteImport.update({
+  id: '/reset-password',
+  path: '/reset-password',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthenticatedAdminRoute = AuthenticatedAdminRouteImport.update({
@@ -102,6 +108,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/admin-connexion': typeof AdminConnexionRoute
   '/auth': typeof AuthRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/admin': typeof AuthenticatedAdminRouteWithChildren
   '/espace-pharmacien': typeof AuthenticatedEspacePharmacienRoute
   '/medicaments/$id': typeof MedicamentsIdRoute
@@ -117,6 +124,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/admin-connexion': typeof AdminConnexionRoute
   '/auth': typeof AuthRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/espace-pharmacien': typeof AuthenticatedEspacePharmacienRoute
   '/medicaments/$id': typeof MedicamentsIdRoute
   '/pharmacies/$id': typeof PharmaciesIdRoute
@@ -133,6 +141,7 @@ export interface FileRoutesById {
   '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
   '/admin-connexion': typeof AdminConnexionRoute
   '/auth': typeof AuthRoute
+  '/reset-password': typeof ResetPasswordRoute
   '/_authenticated/admin': typeof AuthenticatedAdminRouteWithChildren
   '/_authenticated/espace-pharmacien': typeof AuthenticatedEspacePharmacienRoute
   '/medicaments/$id': typeof MedicamentsIdRoute
@@ -150,6 +159,7 @@ export interface FileRouteTypes {
     | '/'
     | '/admin-connexion'
     | '/auth'
+    | '/reset-password'
     | '/admin'
     | '/espace-pharmacien'
     | '/medicaments/$id'
@@ -165,6 +175,7 @@ export interface FileRouteTypes {
     | '/'
     | '/admin-connexion'
     | '/auth'
+    | '/reset-password'
     | '/espace-pharmacien'
     | '/medicaments/$id'
     | '/pharmacies/$id'
@@ -180,6 +191,7 @@ export interface FileRouteTypes {
     | '/_authenticated'
     | '/admin-connexion'
     | '/auth'
+    | '/reset-password'
     | '/_authenticated/admin'
     | '/_authenticated/espace-pharmacien'
     | '/medicaments/$id'
@@ -197,6 +209,7 @@ export interface RootRouteChildren {
   AuthenticatedRouteRoute: typeof AuthenticatedRouteRouteWithChildren
   AdminConnexionRoute: typeof AdminConnexionRoute
   AuthRoute: typeof AuthRoute
+  ResetPasswordRoute: typeof ResetPasswordRoute
   MedicamentsIdRoute: typeof MedicamentsIdRoute
   PharmaciesIdRoute: typeof PharmaciesIdRoute
   MedicamentsIndexRoute: typeof MedicamentsIndexRoute
@@ -231,6 +244,13 @@ declare module '@tanstack/react-router' {
       path: '/auth'
       fullPath: '/auth'
       preLoaderRoute: typeof AuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reset-password': {
+      id: '/reset-password'
+      path: '/reset-password'
+      fullPath: '/reset-password'
+      preLoaderRoute: typeof ResetPasswordRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/_authenticated/admin': {
@@ -341,6 +361,7 @@ const rootRouteChildren: RootRouteChildren = {
   AuthenticatedRouteRoute: AuthenticatedRouteRouteWithChildren,
   AdminConnexionRoute: AdminConnexionRoute,
   AuthRoute: AuthRoute,
+  ResetPasswordRoute: ResetPasswordRoute,
   MedicamentsIdRoute: MedicamentsIdRoute,
   PharmaciesIdRoute: PharmaciesIdRoute,
   MedicamentsIndexRoute: MedicamentsIndexRoute,

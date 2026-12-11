@@ -29,3 +29,7 @@
 - Permanent directory evidence is stored separately from duty_rotations; imported conversation claims remain unverified candidates, and only uniquely matched pharmacies with exact existing coordinates can be linked. Rotations use dated source evidence and never populate habitual hours.
 - Public user requests live in `support_requests` (anonymous insert-only, admin read/update via RLS + trigger-locked content), separate from pharmacist `pharmacy_requests`, so visitor reports never edit listings automatically.
 - Open/closed status uses only unambiguous daily ranges (`src/lib/opening-hours.ts`) and shows unknown otherwise.
+
+- Directions use Google Maps universal navigation URLs with LocationProvider origin and real pharmacy coordinates; no fabricated routes or travel times.
+- Password recovery uses Cloud Auth recovery links on the public reset-password route; never hard-code or disclose account passwords.
+- AdminPageGuide is editorial guidance for the three management pages; keep the existing dashboard unchanged.

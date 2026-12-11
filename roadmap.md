@@ -44,3 +44,11 @@
 - [x] Admin login page, top bar with profile, Admin link in public tabs
 - [x] Public cards: open/closed status, duty dates; completeness report
 - [ ] Complete remaining listings (phones, usual hours, 2 region/department) — needs reliable published sources or pharmacy confirmation
+
+## Améliorations de présentation et accès (11 décembre)
+- [x] Itinéraire depuis la position actuelle : pharmacie la plus proche interrogée via RPC, départ GPS et modes voiture/pied/transports, guidage externe Google Maps. Liens vérifiés sur mobile ; guidage réel à confirmer sur le site publié.
+- [x] Récupération du mot de passe administrateur par e-mail et page publique protégée contre les liens absents ; aucun mot de passe lisible ni codé. Entrée et lien invalide vérifiés.
+- [x] Enrichir Pharmacies, Gardes et Demandes : guides de traitement, indicateurs réels contextualisés, source des gardes et badges ; tableau de bord inchangé.
+- [x] Vérifier les parcours publics GPS/itinéraire, les trois pages admin dans le navigateur et les 66 tests.
+
+- [ ] Confirmer la réception du lien de récupération et choisir le mot de passe — attend la publication de la nouvelle page et l’ouverture de l’e-mail par le propriétaire ; aucun e-mail de test envoyé ni mot de passe changé.

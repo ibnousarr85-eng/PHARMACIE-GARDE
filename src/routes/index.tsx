@@ -4,6 +4,7 @@ import { Clock, MapPin, ShieldCheck, Store } from "lucide-react";
 import { AppShell } from "@/components/garde/AppShell";
 import { SearchInput } from "@/components/garde/SearchInput";
 import { LocationPicker } from "@/components/garde/LocationPicker";
+import { NearestItinerary } from "@/components/garde/Itinerary";
 import { Button } from "@/components/ui/button";
 import { useUserLocation } from "@/lib/location";
 import hero from "@/assets/pharmacie-hero.jpg";
@@ -94,6 +95,7 @@ function Home() {
               Trouver une pharmacie
             </Button>
           </form>
+          <NearestItinerary />
 
           <Link
             to="/espace-pharmacien"
