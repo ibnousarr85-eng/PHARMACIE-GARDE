@@ -48,19 +48,26 @@ const byDepartment = (rows: Row[]) => {
   return rest > 0 ? [...top, { label: "Autres", count: rest, pct: pct(rest, rows.length) }] : top;
 };
 
-export const adminDashboardQuery = queryOptions({
-  queryKey: ["admin-dashboard"],
+export function dashboardSince(days: number, now = new Date()) {
+  const start = new Date(now);
+  start.setUTCHours(0, 0, 0, 0);
+  start.setUTCDate(start.getUTCDate() - (days - 1));
+  return start.toISOString();
+}
+export const adminDashboardQuery = (days = 1) => queryOptions({
+  queryKey: ["admin-dashboard", days],
   refetchInterval: 60_000,
   queryFn: async () => {
     const now = new Date().toISOString();
+    const since = dashboardSince(days);
     const [rows, rotations, requests, support, medicines, stock, supportList, medList] = await Promise.all([
       allPharmacies(),
       supabase.from("duty_rotations").select("id,ends_at,pharmacy:pharmacies(id,name,city)").in("validation_status", ["source_checked", "validated"]).lte("starts_at", now).gt("ends_at", now).order("ends_at"),
-      supabase.from("pharmacy_requests").select("id,name,created_at,pharmacy_id,pharmacy:pharmacies(name)", { count: "exact" }).eq("status", "pending").order("created_at").limit(3),
-      supabase.from("support_requests").select("id", { count: "exact", head: true }).in("status", ["pending", "in_progress"]),
+      supabase.from("pharmacy_requests").select("id,name,created_at,pharmacy_id,pharmacy:pharmacies(name)", { count: "exact" }).eq("status", "pending").gte("created_at", since).order("created_at").limit(3),
+      supabase.from("support_requests").select("id", { count: "exact", head: true }).in("status", ["pending", "in_progress"]).gte("created_at", since),
       supabase.from("medicines").select("id", { count: "exact", head: true }),
       supabase.from("pharmacy_stock").select("pharmacy_id,medicine_id").gt("quantity", 0),
-      supabase.from("support_requests").select("id,request_type,created_at,pharmacy:pharmacies(name)").in("status", ["pending", "in_progress"]).order("created_at", { ascending: false }).limit(3),
+      supabase.from("support_requests").select("id,request_type,created_at,pharmacy:pharmacies(name)").in("status", ["pending", "in_progress"]).gte("created_at", since).order("created_at", { ascending: false }).limit(3),
       supabase.from("medicines").select("id,name,dosage").order("name").limit(1000),
     ]);
     for (const r of [rotations, requests, support, medicines, stock, supportList, medList]) if (r.error) throw r.error;

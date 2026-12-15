@@ -71,6 +71,20 @@
       "when": 1796774918075,
       "tag": "0009_validate_complete_admin_directory",
       "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1797323843063,
+      "tag": "0010_admin_medicine_catalog",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1797323977771,
+      "tag": "0011_optimize_medicine_admin_permissions",
+      "breakpoints": true
     }
   ]
 }

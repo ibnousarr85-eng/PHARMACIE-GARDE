@@ -32,4 +32,6 @@
 
 - Directions use Google Maps universal navigation URLs with LocationProvider origin and real pharmacy coordinates; no fabricated routes or travel times.
 - Password recovery uses Cloud Auth recovery links on the public reset-password route; never hard-code or disclose account passwords.
-- AdminPageGuide is editorial guidance for the three management pages; keep the existing dashboard unchanged.
+- AdminPageGuide provides editorial guidance for management pages; dashboard period filters scope incoming requests only, while duty and directory figures remain current.
+- Admin medicine management uses the existing medicines table with role-based RLS; block deletion of medicines referenced by real or demo stocks to preserve declarations.
+- All admin child pages inherit decorative sky-blue shapes from AdminLayout, avoiding duplicated page backgrounds.

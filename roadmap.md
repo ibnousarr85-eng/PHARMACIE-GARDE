@@ -52,3 +52,9 @@
 - [x] Vérifier les parcours publics GPS/itinéraire, les trois pages admin dans le navigateur et les 66 tests.
 
 - [ ] Confirmer la réception du lien de récupération et choisir le mot de passe — attend la publication de la nouvelle page et l’ouverture de l’e-mail par le propriétaire ; aucun e-mail de test envoyé ni mot de passe changé.
+
+## Présentation admin et catalogue (15 décembre)
+- [x] Fond bleu ciel commun à toutes les pages admin.
+- [x] Filtres temporels fonctionnels du tableau de bord.
+- [x] Cinquième rubrique Médicaments avec gestion réelle, recherche, pagination et protection des stocks.
+- [x] Vérifications navigateur des cinq pages, CRUD temporaire et visibilité publique ; 72 tests passent ; contrôle d’accès catalogue et protection des stocks.

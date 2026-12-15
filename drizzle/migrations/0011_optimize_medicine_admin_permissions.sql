@@ -1,0 +1,4 @@
+DROP POLICY "Admins add medicines" ON public.medicines;
+ALTER POLICY "Pharmacists add medicines" ON public.medicines WITH CHECK ((select public.has_role((select auth.uid()), 'admin')) OR (created_by = (select auth.uid()) AND EXISTS (SELECT 1 FROM public.pharmacies p WHERE p.owner_id = (select auth.uid()))));
+ALTER POLICY "Admins edit medicines" ON public.medicines USING ((select public.has_role((select auth.uid()), 'admin'))) WITH CHECK ((select public.has_role((select auth.uid()), 'admin')));
+ALTER POLICY "Admins delete medicines" ON public.medicines USING ((select public.has_role((select auth.uid()), 'admin')));

@@ -1,0 +1,6 @@
+GRANT INSERT, UPDATE, DELETE ON public.medicines TO authenticated;
+CREATE POLICY "Admins add medicines" ON public.medicines FOR INSERT TO authenticated WITH CHECK (public.has_role(auth.uid(), 'admin'));
+CREATE POLICY "Admins edit medicines" ON public.medicines FOR UPDATE TO authenticated USING (public.has_role(auth.uid(), 'admin')) WITH CHECK (public.has_role(auth.uid(), 'admin'));
+CREATE POLICY "Admins delete medicines" ON public.medicines FOR DELETE TO authenticated USING (public.has_role(auth.uid(), 'admin'));
+CREATE OR REPLACE FUNCTION public.protect_catalog_medicine() RETURNS trigger LANGUAGE plpgsql SET search_path = public AS $$ BEGIN IF TG_OP='DELETE' THEN IF EXISTS (SELECT 1 FROM public.pharmacy_stock WHERE medicine_id=OLD.id) OR EXISTS (SELECT 1 FROM public.pharmacy_demo_stock WHERE medicine_id=OLD.id) THEN RAISE EXCEPTION 'Ce médicament est lié à un stock : suppression impossible.'; END IF; RETURN OLD; END IF; IF length(trim(NEW.name)) < 2 OR length(NEW.name)>150 THEN RAISE EXCEPTION 'Le nom doit contenir entre 2 et 150 caractères.'; END IF; RETURN NEW; END $$;
+CREATE TRIGGER protect_catalog_medicine BEFORE INSERT OR UPDATE OR DELETE ON public.medicines FOR EACH ROW EXECUTE FUNCTION public.protect_catalog_medicine();
