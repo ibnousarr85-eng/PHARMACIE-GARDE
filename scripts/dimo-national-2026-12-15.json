@@ -1,0 +1,1212 @@
+[
+  {
+    "name": "Pharmacie Dakaroise",
+    "city": "Dakar",
+    "hours": "08h-20h",
+    "address": "Bd El Hadj Djily Mbaye",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338425464",
+    "source_url": "https://dimomed.com/structures-de-sante/la-grande-pharmacie-dakaroise/"
+  },
+  {
+    "name": "Pharmacie Mame Diarra Bousso Mbacke",
+    "city": "Kaolack",
+    "hours": "24h/24",
+    "address": "Près de la Senelec, marché au poisson",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339419681",
+    "source_url": "https://dimomed.com/structures-de-sante/mame-diarra-bousso-mbacke/"
+  },
+  {
+    "name": "Pharmacie Abdoul Aziz Vezia",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Près du Stade Municipal Ibrahima Boye (Ex Ndiarème)",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338371303",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-abdoul-aziz-vezia/"
+  },
+  {
+    "name": "Pharmacie Adja Aissatou Ba",
+    "city": "Kaffrine",
+    "hours": "24h/24",
+    "address": "Escale, sur la RN1, à côté de la Banque Agricole",
+    "start": "12/12/2026",
+    "end": "18/12/2026",
+    "phone": "+221339465146",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-adja-aissatou-ba/"
+  },
+  {
+    "name": "Pharmacie Adja Daro",
+    "city": "Louga",
+    "hours": "24h/24",
+    "address": "Keur Serigne Bara, vers le rond-point Garage Dakar",
+    "start": "11/12/2026",
+    "end": "17/12/2026",
+    "phone": "+221339673221",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-adja-daro/"
+  },
+  {
+    "name": "Pharmacie Ainoumadi",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "1048 cité ainoumadi",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338785108",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-ainoumadi/"
+  },
+  {
+    "name": "Pharmacie Aminata",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Pikine",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338549582",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-aminata/"
+  },
+  {
+    "name": "Pharmacie Anna Kadet",
+    "city": "Dakar",
+    "hours": "24h/24",
+    "address": "En face Hopital Le Dantec, Route de la Corniche Est",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338495090",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-anna-kadet/"
+  },
+  {
+    "name": "Pharmacie Atlantique Mamelle",
+    "city": "Dakar",
+    "hours": "09h-23h",
+    "address": "Près de l’université EUROMED",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338602424",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-atlantique-mamelle/"
+  },
+  {
+    "name": "Pharmacie Bakh Yaye",
+    "city": "Louga",
+    "hours": "24h/24",
+    "address": "Route de Coki, marché, en face de Jummah Mame Malick",
+    "start": "11/12/2026",
+    "end": "17/12/2026",
+    "phone": "+221339670010",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-bakh-yaye/"
+  },
+  {
+    "name": "Pharmacie Bandel Sall",
+    "city": "Saint-Louis",
+    "hours": "24h/24",
+    "address": "Campement, en face du CEM n° 1",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339633095",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-bandel-sall/"
+  },
+  {
+    "name": "Pharmacie Birane Ly",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Route de Jaxaye, Keur Massar",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221788087878",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-birane-ly/"
+  },
+  {
+    "name": "Pharmacie Ceerno Yaal",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Parcelles Assainies, unité 26",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338357850",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-ceerno-yall/"
+  },
+  {
+    "name": "Pharmacie Centrale",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Quartier Rufisque Nord",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338360059",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-centrale/"
+  },
+  {
+    "name": "Pharmacie Cheikh Ahmadou Bamba",
+    "city": "Dakar",
+    "hours": "24h/24",
+    "address": "Rue Mangin, 95 Avenue Place 116",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338483575",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-cheikh-ahmadou-bamba/"
+  },
+  {
+    "name": "Pharmacie Cheikh Ahmed Tidiane SY",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "L’arrêt 38 sur le passage du BRT, Guédiawaye",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338372656",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-cheikh-ahmed-tidiane-sy-2/"
+  },
+  {
+    "name": "Pharmacie Cheikh Issa",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "P.A, en face de la station Total",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338350952",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-cheikh-issa-aw/"
+  },
+  {
+    "name": "Pharmacie Cheikh Marie Saliou",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Foire (CICES) derrière la gendarmerie",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338221674",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-cheikh-marie-saliou/"
+  },
+  {
+    "name": "Pharmacie Cherif",
+    "city": "Dakar",
+    "hours": "09h-23h",
+    "address": "Parcelles assainies, unité 4",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338357827",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-cherif-2/"
+  },
+  {
+    "name": "Pharmacie Chifaoun",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "croisement de la Rue 18 x Rue 17 (ou au 17 Rue 18 selon les registres d’adresses)",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338231313",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-chifaoun/"
+  },
+  {
+    "name": "Pharmacie Cité Asecna",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Ouakam cité asecna",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338605352",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-cite-asecna/"
+  },
+  {
+    "name": "Pharmacie Cité Avion",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Ouakam cité avion",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338606161",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-cite-avion/"
+  },
+  {
+    "name": "Pharmacie Cité Lamy Ashabul Yamine",
+    "city": "Thiès",
+    "hours": "24h/24",
+    "address": "Rond-Point hôpital Régional, boulevard vers Keur Dago",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339512404",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-cite-lamy-ashabul-yamine/"
+  },
+  {
+    "name": "Pharmacie Conseil",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "2 voie liberté 6, en face Numéro UNO",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338276162",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-conseil/"
+  },
+  {
+    "name": "Pharmacie Dardanelles",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "36 Rue des Dardanelles, face à l’ex-Service d’hygiène de Dakar.",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338211520",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-dardanelles/"
+  },
+  {
+    "name": "Pharmacie De La Renaissance",
+    "city": "Dakar",
+    "hours": "24h/24",
+    "address": "Av Cheikh Anta Diop, allant vers la mairie de OUAKAM",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338602482",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-de-la-renaissance-ouakam/"
+  },
+  {
+    "name": "Pharmacie DE LA Rue 6",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "intersection Rue 6 x Rue 5 (ou selon certaines cartographies, entre la Rue 5 et la Rue 7)",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338425312",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-de-la-rue-6/"
+  },
+  {
+    "name": "Pharmacie Scat Urbam",
+    "city": "Dakar",
+    "hours": "09h-23h",
+    "address": "En face de la clinique dentaire EDI, Grand Yoff",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338272934",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-de-la-scat-urban/"
+  },
+  {
+    "name": "Pharmacie Des Mamelles",
+    "city": "Dakar",
+    "hours": "24h/24",
+    "address": "Rond point des mamelles",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338205665",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-des-mamelles/"
+  },
+  {
+    "name": "Pharmacie Djimby",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Route des Niayes",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338232204",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-djimby/"
+  },
+  {
+    "name": "Pharmacie Drugstore",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Av G Pompidou",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338222227",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-drugstore-2/"
+  },
+  {
+    "name": "Pharmacie Du Batrain",
+    "city": "Dakar",
+    "hours": "09h-23h",
+    "address": "Ouakam Cité Batrain",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338227171",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-du-batrain/"
+  },
+  {
+    "name": "Pharmacie Du Boulevard",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Bd Gueule Tapée",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338686705",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-du-boulevard/"
+  },
+  {
+    "name": "Pharmacie Du Cap Vert",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Située sur l’Avenue du Président Lamine Guèye. 178 Avenue Place 71",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338217406",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-du-cap-vert/"
+  },
+  {
+    "name": "Pharmacie Du Guet",
+    "city": "Dakar",
+    "hours": "08h-19h",
+    "address": "Rue Huart, Plateau",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338216820",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-du-guet/"
+  },
+  {
+    "name": "Pharmacie du Lycee",
+    "city": "Kaolack",
+    "hours": "24h/24",
+    "address": "Près du lycée Valdiodio Ndiaye",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339419455",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-du-lycee-2/"
+  },
+  {
+    "name": "Pharmacie du Ndoucoumane",
+    "city": "Kaffrine",
+    "hours": "24h/24",
+    "address": "En face (à l'ouest) du marché central de Kaffrine",
+    "start": "12/12/2026",
+    "end": "18/12/2026",
+    "phone": "+221339461050",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-du-ndoucoumane/"
+  },
+  {
+    "name": "Pharmacie du Soleil Levant",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Entre Hamo4-Hamo5. Route du trajet des bus 42, 28, 32 à côté du marché Mame Diarra",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221301007050",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-du-soleil-levant/"
+  },
+  {
+    "name": "Pharmacie El H Abdoul Boutou Kane",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "ARAFAT II RUFISQUE N°427, Près du Marché Mardi",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338366586",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-el-h-abdoul-boutou-kane/"
+  },
+  {
+    "name": "Pharmacie El Hadji Aïdara Et Hawa",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Grand Yoff",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338276904",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-el-hadji-aidara-awa/"
+  },
+  {
+    "name": "Pharmacie El Hadji Makhtar Ndiaye",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Rufisque Cité Tako Nord",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338363237",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-el-hadji-makhtar-ndiaye/"
+  },
+  {
+    "name": "Pharmacie El Hadji Malick Sy",
+    "city": "Dakar",
+    "hours": "07h-23h",
+    "address": "Av Malick Sy",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221786346132",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-el-hadji-malick-sy/"
+  },
+  {
+    "name": "Pharmacie Fa Cheikhou",
+    "city": "Saint-Louis",
+    "hours": "24h/24",
+    "address": "Sor III",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339612984",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-fa-cheikhou/"
+  },
+  {
+    "name": "Pharmacie Fass",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Rufisque Fass, Route de Nimzath",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338369090",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-fass/"
+  },
+  {
+    "name": "Pharmacie Fatim Zahara",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "65 Rue 27, Médina",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338229070",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-fatim-zahra/"
+  },
+  {
+    "name": "Pharmacie Fatou Ideu Sy",
+    "city": "Dakar",
+    "hours": "07h-23h",
+    "address": "Rue GY 316 , Grand Yoff",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338278720",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-fatou-ideu-sy/"
+  },
+  {
+    "name": "Pharmacie Fatoumata Zahra",
+    "city": "Kaolack",
+    "hours": "24h/24",
+    "address": "Médina Baye, en face de Keur Baba Lamine",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339417491",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-fatoumata-zahra/"
+  },
+  {
+    "name": "Pharmacie Gambetta",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "SANDAGA, centre ville, Av place 71",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338210818",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-gambetta/"
+  },
+  {
+    "name": "Pharmacie Gorom",
+    "city": "Dakar",
+    "hours": "08h-21h",
+    "address": "Rue Amadou Assane Ndoye",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338425464",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-gorom/"
+  },
+  {
+    "name": "Pharmacie Guigon",
+    "city": "Dakar",
+    "hours": "07h-22h",
+    "address": "Av Pompidou, Plateau",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338230333",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-guigon/"
+  },
+  {
+    "name": "Pharmacie Hisham",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "FOIRE CICES, Derrière Impôt et Domaines, Rue GY 02",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338133940",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-hisham/"
+  },
+  {
+    "name": "Pharmacie Ibrahima",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "La rue GY 257 allant vers le rond point grand yoff",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338279483",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-ibrahima/"
+  },
+  {
+    "name": "Pharmacie Imame Assane Cisse",
+    "city": "Kaolack",
+    "hours": "24h/24",
+    "address": "Sara, garage Mamour Beye",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339421287",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-imame-assane-cisse/"
+  },
+  {
+    "name": "Pharmacie Indépendance",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Place de l’indépendance",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338217070",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-independance/"
+  },
+  {
+    "name": "Pharmacie Kaba Kone",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Parcelles assainies",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338556651",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-kaba-kone/"
+  },
+  {
+    "name": "Pharmacie Kaiser",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Ouakam, en face de la Clinique Dentaire Innovation Smile",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338209515",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-kaiser/"
+  },
+  {
+    "name": "Pharmacie Kermel",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Av Hassan II, près de la place de l’indépendance",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338224334",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-kermel/"
+  },
+  {
+    "name": "Pharmacie Keur Souleymane",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "rue 10, Pikine",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338541628",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-keur-souleymane/"
+  },
+  {
+    "name": "Pharmacie Khadidja",
+    "city": "Dakar",
+    "hours": "08h-21h",
+    "address": "Près de la station Shell",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338209362",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-khadidja/"
+  },
+  {
+    "name": "Pharmacie Khadija Ba",
+    "city": "Dakar",
+    "hours": "24h/24",
+    "address": "Tally Boumack, en face de la Société Générale (SGBS), Pikine",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338532946",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-khadija-ba/"
+  },
+  {
+    "name": "Pharmacie Khadim Rassoul",
+    "city": "Thiès",
+    "hours": "24h/24",
+    "address": "Grand Standing en face la Cité Sofraco",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339542857",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-khadim-rassoul/"
+  },
+  {
+    "name": "Pharmacie Las Palmas",
+    "city": "Dakar",
+    "hours": "24h/24",
+    "address": "Près de l’hôpital Dalal Ak Diam",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338772707",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-las-palmas/"
+  },
+  {
+    "name": "Pharmacie Lota",
+    "city": "Dakar",
+    "hours": "07h-23h",
+    "address": "Rue 6 x 19, Médina",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338222556",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-lota/"
+  },
+  {
+    "name": "Pharmacie Mactar Diaw",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Précisément au 350 Zone de Captage, à proximité de la Cité Compagnie des Eaux.",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338676712",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-mactar-diaw/"
+  },
+  {
+    "name": "Pharmacie Maguette Beye",
+    "city": "Kaolack",
+    "hours": "24h/24",
+    "address": "Dialègne, en face du bloc scientifique",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339421192",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-maguette-beye/"
+  },
+  {
+    "name": "Pharmacie Malibu Plage",
+    "city": "Dakar",
+    "hours": "08h-00h",
+    "address": "Cité Atépa, Villa N°20, Golf sud, Guédiawaye Dakar 50100",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338723838",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-malibu-plage/"
+  },
+  {
+    "name": "Pharmacie Fatou Diop Yoro",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Rue 11, Médina",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338424582",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-mame-fatou-diop-yoro/"
+  },
+  {
+    "name": "Pharmacie Mame Ibrahima Fall B Baye",
+    "city": "Kaolack",
+    "hours": "24h/24",
+    "address": "Thiofack, arrêt Mingue Thiam",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339414819",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-mame-ibrahima-fall-b-baye/"
+  },
+  {
+    "name": "Pharmacie Reubeuss",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Rue Ambroise Mendy x Séllé Diop",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338428817",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-mame-lika-de-rebeus/"
+  },
+  {
+    "name": "Pharmacie Mame Rokhy Ndieme",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Rufisque Nord (sortie péage 10), Route de l’Hôpital Youssou Mbargane",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338445329",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-mame-rokhy-ndieme/"
+  },
+  {
+    "name": "Pharmacie Maodo Malick",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Rue GY 189",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338672146",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-maodo-malick/"
+  },
+  {
+    "name": "Pharmacie Mariama",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Près de l’école privé Fad djal",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338550740",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-mariama/"
+  },
+  {
+    "name": "Pharmacie Marie Esseteine Manga",
+    "city": "Dakar",
+    "hours": "24h/24",
+    "address": "Jaxaay 2, près de l’ancien terminus 70",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221773971111",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-marie-esseteine-manga/"
+  },
+  {
+    "name": "Pharmacie Maxime Camara",
+    "city": "Kaffrine",
+    "hours": "24h/24",
+    "address": "En face de la station EDK, RN1 sortie vers Tambacounda",
+    "start": "12/12/2026",
+    "end": "18/12/2026",
+    "phone": "+221761664433",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-maxime-camara/"
+  },
+  {
+    "name": "Pharmacie Maya Mame Anso Niang",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Sotrac",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338789298",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-maya-mame-anso-niang/"
+  },
+  {
+    "name": "Pharmacie Mboti Pom",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Bd de la gueule tapée non loin du terminus 62",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": null,
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-mbotti-pom/"
+  },
+  {
+    "name": "Pharmacie Médina",
+    "city": "Dakar",
+    "hours": "08h-21h",
+    "address": "Rue 29 x Blaise Diagne",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338239401",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-medina/"
+  },
+  {
+    "name": "Pharmacie Mère Bity",
+    "city": "Dakar",
+    "hours": "08h-01h",
+    "address": "P.A, unité 12",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338559363",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-mere-bity/"
+  },
+  {
+    "name": "Pharmacie Mignel",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Rue GY 496, Grand Yoff",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338275476",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-mignel/"
+  },
+  {
+    "name": "Pharmacie Moderne",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Arrêt Djakarta le beau de socosim",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338362298",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-moderne/"
+  },
+  {
+    "name": "Pharmacie Mossane",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Terminus Hamo 6, près de la cité Air Afrique",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221773651619",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-mossane-2/"
+  },
+  {
+    "name": "Pharmacie Mouhamed Rassoul VDN",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "VDN Foire, face Cité Tobago N°4",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221773764615",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-mouhamed-rassoul-vdn/"
+  },
+  {
+    "name": "Pharmacie Mouridoulahi",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Terrain Sante Yalla, Rufisque",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338365700",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-mouridoulahi/"
+  },
+  {
+    "name": "Pharmacie Nabi",
+    "city": "Kaolack",
+    "hours": "24h/24",
+    "address": "En face de la clinique Thiongane",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339419747",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-nabi/"
+  },
+  {
+    "name": "Pharmacie Ndéye Fambaye Gaye",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Quartier Fass, en face de l’école Dangou",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338361414",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-ndeye-fambaye-gaye/"
+  },
+  {
+    "name": "Pharmacie Ndeye Fary Sy",
+    "city": "Kaffrine",
+    "hours": "24h/24",
+    "address": "En face de la clinique Ndoucoumane, RN1 sortie vers Kaolack",
+    "start": "12/12/2026",
+    "end": "18/12/2026",
+    "phone": "+221339461482",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-ndeye-fary-sy/"
+  },
+  {
+    "name": "Pharmacie Ndiol Fouta",
+    "city": "Saint-Louis",
+    "hours": "24h/24",
+    "address": "Sor II",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339610880",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-ndiol-fouta/"
+  },
+  {
+    "name": "Pharmacie Nelson Mandela",
+    "city": "Dakar",
+    "hours": "24h/24",
+    "address": "Avenue Nelson Mandela, en face de l’Hôpital Principal de Dakar",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338212172",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-nelson-mandela/"
+  },
+  {
+    "name": "Pharmacie Ngane",
+    "city": "Kaolack",
+    "hours": "24h/24",
+    "address": "Ngane Alassane, route de Gossas",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339424791",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-ngane/"
+  },
+  {
+    "name": "Pharmacie Nouvelle Fleuve",
+    "city": "Saint-Louis",
+    "hours": "24h/24",
+    "address": "Sor I",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339617618",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-nouvelle-fleuve/"
+  },
+  {
+    "name": "Pharmacie Omar",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Hamo Grand-Yoff. Villa S13",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338357800",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-omar/"
+  },
+  {
+    "name": "Pharmacie Pascal",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Terminus 54",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338377713778274415",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-pascal/"
+  },
+  {
+    "name": "Pharmacie Pasteur",
+    "city": "Dakar",
+    "hours": "24h/24",
+    "address": "Avenue Pasteur, à côté de la station service Shell",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338217035",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-pasteur/"
+  },
+  {
+    "name": "Pharmacie Principale",
+    "city": "Saint-Louis",
+    "hours": "24h/24",
+    "address": "Île et Langue de Barbarie",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339611095",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-principale-3/"
+  },
+  {
+    "name": "Pharmacie Principale",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Tally Boumack, Pikine",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338346923",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-principale-pikine/"
+  },
+  {
+    "name": "Pharmacie Principale",
+    "city": "Thiès",
+    "hours": "24h/24",
+    "address": "Marché central près du cinéma Agora",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339520727",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-principale/"
+  },
+  {
+    "name": "Pharmacie De La République",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "15 Rue de la République",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338211663",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-republique/"
+  },
+  {
+    "name": "Pharmacie Résidence",
+    "city": "Thiès",
+    "hours": "24h/24",
+    "address": "Rond-Point SDE Hlm route de Dakar",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339511170",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-residence/"
+  },
+  {
+    "name": "Pharmacie Rokya",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Près du Lycée d’excellence privé Cheikh Omar Tall Nafoore mère",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338203981",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-rokya/"
+  },
+  {
+    "name": "Pharmacie Rolland",
+    "city": "Dakar",
+    "hours": "08h-21h",
+    "address": "35 Rue Abdoul Karim Bourgi",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338217810",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-rolland/"
+  },
+  {
+    "name": "Pharmacie Rond Point",
+    "city": "Dakar",
+    "hours": "07h-19h",
+    "address": "1 Av. Hassan II, Plateau",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338226501",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-rond-point/"
+  },
+  {
+    "name": "Pharmacie Royale",
+    "city": "Dakar",
+    "hours": "24h/24",
+    "address": "Medina rue 13, x Av. Blaise Diagne",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221776787474",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-royale/"
+  },
+  {
+    "name": "Pharmacie Sahm Guédiawaye",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Près du marché Sahm, Guédiawaye",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338376150",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-sahm-guediawaye/"
+  },
+  {
+    "name": "Pharmacie Serigne Fallou Mbacke Rufisque",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Pont Dangou à côté se la mosquée Toucouleur, près de la gare ferroviaire en allant vers Sangalcam",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338362302",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-serigne-fallou-mbacke-rufisque/"
+  },
+  {
+    "name": "Pharmacie Sérigne Mbacké Madina",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Rue 10 à côté du marché Zing, Pikine",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338349599",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-serigne-mbacke-madina/"
+  },
+  {
+    "name": "Pharmacie Seydou Nourou Tall",
+    "city": "Dakar",
+    "hours": "07h-23h",
+    "address": "Pikine Tally Icotaf",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338340842",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-seydou-nourou-tall/"
+  },
+  {
+    "name": "Pharmacie Shelter",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Vers le rond point grand yoff",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338274329",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-shelter-2/"
+  },
+  {
+    "name": "Pharmacie Soda / Marché Zinc",
+    "city": "Dakar",
+    "hours": "08h-23h",
+    "address": "Tally Boumack villa 3839, Pikine",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338347739",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-soda-marche-zinc/"
+  },
+  {
+    "name": "Pharmacie Sonatel 1",
+    "city": "Dakar",
+    "hours": "24h/24",
+    "address": "Derrière l’hôpital SAMU, Grand Yoff",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338272122",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-sonatel-1/"
+  },
+  {
+    "name": "Pharmacie Sud Foire",
+    "city": "Dakar",
+    "hours": "08h-00h",
+    "address": "44 Voie de degagement N, Grand Yoff",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338273934",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-sud-foire/"
+  },
+  {
+    "name": "Pharmacie Sylla",
+    "city": "Dakar",
+    "hours": "08h-00h",
+    "address": "En face du stade Amadou Barry, Pikine",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221779062122",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-sylla/"
+  },
+  {
+    "name": "Pharmacie Tamba",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Zone de Recasement, après le lycée Recasement",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221781479002",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-tamba/"
+  },
+  {
+    "name": "Pharmacie Thierno M. Seydou BA",
+    "city": "Dakar",
+    "hours": "24h/24",
+    "address": "En face de l’hôtal Roi Baudouin de Guédiawaye",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338373837",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-thierno-m-seydou-ba/"
+  },
+  {
+    "name": "Pharmacie Village Artisanal",
+    "city": "Kaolack",
+    "hours": "24h/24",
+    "address": "Près du village artisanal",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339417858",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-village-artisanal/"
+  },
+  {
+    "name": "Pharmacie Vital",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Rue Felix Faure",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338224334",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-vital/"
+  },
+  {
+    "name": "Pharmacie Wagane Diouf",
+    "city": "Dakar",
+    "hours": "07h-22h",
+    "address": "Rue W. Diouf",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338429232",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-wagane-diouf/"
+  },
+  {
+    "name": "Pharmacie Woré Fall",
+    "city": "Dakar",
+    "hours": "08h-00h",
+    "address": "50 Rue GY 476, Grand Yoff",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338279602",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-wore-fall/"
+  },
+  {
+    "name": "Pharmacie Yacine",
+    "city": "Dakar",
+    "hours": "24h/24",
+    "address": "P.A, près du centre de santé Abdoul Aziz Sy Dabakh",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338357858",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-yacine/"
+  },
+  {
+    "name": "Pharmacie Yaye Aminata",
+    "city": "Dakar",
+    "hours": "08h-22h",
+    "address": "Près d’Auchan Ouakan Renaissance",
+    "start": "15/12/2026",
+    "end": "22/12/2026",
+    "phone": "+221338600675",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-yaye-aminata/"
+  },
+  {
+    "name": "Pharmacie Yaye Mané",
+    "city": "Thiès",
+    "hours": "24h/24",
+    "address": "Cité ouvrière de Fandène près du terrain Rail",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221785865944",
+    "source_url": "https://dimomed.com/structures-de-sante/pharmacie-yaye-mane/"
+  },
+  {
+    "name": "Pharmacie Serigne Saliou Touré",
+    "city": "Thiès",
+    "hours": "24h/24",
+    "address": "Route de Khombole après le lycée Ahmadou Ndack Seck coté SERAS",
+    "start": "12/12/2026",
+    "end": "19/12/2026",
+    "phone": "+221339041919",
+    "source_url": "https://dimomed.com/structures-de-sante/serigne-saliou-toure/"
+  }
+]

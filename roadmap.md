@@ -58,3 +58,9 @@
 - [x] Filtres temporels fonctionnels du tableau de bord.
 - [x] Cinquième rubrique Médicaments avec gestion réelle, recherche, pagination et protection des stocks.
 - [x] Vérifications navigateur des cinq pages, CRUD temporaire et visibilité publique ; 72 tests passent ; contrôle d’accès catalogue et protection des stocks.
+
+## Actualisation DIMO (15 décembre)
+- [x] Vérifier et archiver les 121 gardes de la publication nationale (11 pages).
+- [x] Importer 34 rotations du 15 au 22 décembre inclus, avec identité, ville, position et fiche source protégées ; garder l'historique et les horaires habituels inchangés.
+- [x] Vérifier les 34 résultats publics, le 22 inclus, le 23 exclu et les 35 anciennes rotations dans le navigateur.
+- [ ] Rattacher les 87 publications restantes — identité et position exactes non confirmées ; Principale est publiée à Thiès et ne doit pas être attribuée à l'officine homonyme de Pikine.
