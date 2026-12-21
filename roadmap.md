@@ -64,3 +64,9 @@
 - [x] Importer 34 rotations du 15 au 22 décembre inclus, avec identité, ville, position et fiche source protégées ; garder l'historique et les horaires habituels inchangés.
 - [x] Vérifier les 34 résultats publics, le 22 inclus, le 23 exclu et les 35 anciennes rotations dans le navigateur.
 - [ ] Rattacher les 87 publications restantes — identité et position exactes non confirmées ; Principale est publiée à Thiès et ne doit pas être attribuée à l'officine homonyme de Pikine.
+
+## Actualisation DIMO (21 décembre)
+- [x] Vérifier et archiver les 119 publications nationales sur dix pages ; confirmer les 34 identités auditées.
+- [x] Ajouter les 34 rotations du 21 au 28 décembre inclus avec source et vérification du 21 décembre à 08:04 UTC ; les 110 anciennes rotations sont conservées.
+- [x] Vérifier les 34 résultats publics, le 28 inclus, le 29 exclu et la période précédente dans le navigateur ; neuf tests ciblés et contrôle du projet réussis.
+- [ ] Rattacher les 85 autres publications — en attente de correspondances certaines avec les fiches existantes.
