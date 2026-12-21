@@ -13,14 +13,17 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
 import { Route as AdminConnexionRouteImport } from './routes/admin-connexion'
 import { Route as AuthRouteImport } from './routes/auth'
+import { Route as ConnexionPersonnelRouteImport } from './routes/connexion-personnel'
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as AuthenticatedAdminRouteImport } from './routes/_authenticated/admin'
 import { Route as AuthenticatedEspacePharmacienRouteImport } from './routes/_authenticated/espace-pharmacien'
+import { Route as AuthenticatedPersonnelRouteImport } from './routes/_authenticated/personnel'
 import { Route as MedicamentsIndexRouteImport } from './routes/medicaments.index'
 import { Route as MedicamentsIdRouteImport } from './routes/medicaments.$id'
 import { Route as PharmaciesIndexRouteImport } from './routes/pharmacies.index'
 import { Route as PharmaciesIdRouteImport } from './routes/pharmacies.$id'
 import { Route as AuthenticatedAdminIndexRouteImport } from './routes/_authenticated/admin.index'
+import { Route as AuthenticatedAdminCalendrierRouteImport } from './routes/_authenticated/admin.calendrier'
 import { Route as AuthenticatedAdminDemandesRouteImport } from './routes/_authenticated/admin.demandes'
 import { Route as AuthenticatedAdminGardesRouteImport } from './routes/_authenticated/admin.gardes'
 import { Route as AuthenticatedAdminMedicamentsRouteImport } from './routes/_authenticated/admin.medicaments'
@@ -45,6 +48,11 @@ const AuthRoute = AuthRouteImport.update({
   path: '/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ConnexionPersonnelRoute = ConnexionPersonnelRouteImport.update({
+  id: '/connexion-personnel',
+  path: '/connexion-personnel',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResetPasswordRoute = ResetPasswordRouteImport.update({
   id: '/reset-password',
   path: '/reset-password',
@@ -61,6 +69,11 @@ const AuthenticatedEspacePharmacienRoute =
     path: '/espace-pharmacien',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
+const AuthenticatedPersonnelRoute = AuthenticatedPersonnelRouteImport.update({
+  id: '/personnel',
+  path: '/personnel',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
 const MedicamentsIndexRoute = MedicamentsIndexRouteImport.update({
   id: '/medicaments/',
   path: '/medicaments/',
@@ -86,6 +99,12 @@ const AuthenticatedAdminIndexRoute = AuthenticatedAdminIndexRouteImport.update({
   path: '/',
   getParentRoute: () => AuthenticatedAdminRoute,
 } as any)
+const AuthenticatedAdminCalendrierRoute =
+  AuthenticatedAdminCalendrierRouteImport.update({
+    id: '/calendrier',
+    path: '/calendrier',
+    getParentRoute: () => AuthenticatedAdminRoute,
+  } as any)
 const AuthenticatedAdminDemandesRoute =
   AuthenticatedAdminDemandesRouteImport.update({
     id: '/demandes',
@@ -115,13 +134,16 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/admin-connexion': typeof AdminConnexionRoute
   '/auth': typeof AuthRoute
+  '/connexion-personnel': typeof ConnexionPersonnelRoute
   '/reset-password': typeof ResetPasswordRoute
   '/admin': typeof AuthenticatedAdminRouteWithChildren
   '/espace-pharmacien': typeof AuthenticatedEspacePharmacienRoute
+  '/personnel': typeof AuthenticatedPersonnelRoute
   '/medicaments/$id': typeof MedicamentsIdRoute
   '/pharmacies/$id': typeof PharmaciesIdRoute
   '/medicaments/': typeof MedicamentsIndexRoute
   '/pharmacies/': typeof PharmaciesIndexRoute
+  '/admin/calendrier': typeof AuthenticatedAdminCalendrierRoute
   '/admin/demandes': typeof AuthenticatedAdminDemandesRoute
   '/admin/gardes': typeof AuthenticatedAdminGardesRoute
   '/admin/medicaments': typeof AuthenticatedAdminMedicamentsRoute
@@ -132,12 +154,15 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/admin-connexion': typeof AdminConnexionRoute
   '/auth': typeof AuthRoute
+  '/connexion-personnel': typeof ConnexionPersonnelRoute
   '/reset-password': typeof ResetPasswordRoute
   '/espace-pharmacien': typeof AuthenticatedEspacePharmacienRoute
+  '/personnel': typeof AuthenticatedPersonnelRoute
   '/medicaments/$id': typeof MedicamentsIdRoute
   '/pharmacies/$id': typeof PharmaciesIdRoute
   '/medicaments': typeof MedicamentsIndexRoute
   '/pharmacies': typeof PharmaciesIndexRoute
+  '/admin/calendrier': typeof AuthenticatedAdminCalendrierRoute
   '/admin/demandes': typeof AuthenticatedAdminDemandesRoute
   '/admin/gardes': typeof AuthenticatedAdminGardesRoute
   '/admin/medicaments': typeof AuthenticatedAdminMedicamentsRoute
@@ -150,13 +175,16 @@ export interface FileRoutesById {
   '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
   '/admin-connexion': typeof AdminConnexionRoute
   '/auth': typeof AuthRoute
+  '/connexion-personnel': typeof ConnexionPersonnelRoute
   '/reset-password': typeof ResetPasswordRoute
   '/_authenticated/admin': typeof AuthenticatedAdminRouteWithChildren
   '/_authenticated/espace-pharmacien': typeof AuthenticatedEspacePharmacienRoute
+  '/_authenticated/personnel': typeof AuthenticatedPersonnelRoute
   '/medicaments/$id': typeof MedicamentsIdRoute
   '/pharmacies/$id': typeof PharmaciesIdRoute
   '/medicaments/': typeof MedicamentsIndexRoute
   '/pharmacies/': typeof PharmaciesIndexRoute
+  '/_authenticated/admin/calendrier': typeof AuthenticatedAdminCalendrierRoute
   '/_authenticated/admin/demandes': typeof AuthenticatedAdminDemandesRoute
   '/_authenticated/admin/gardes': typeof AuthenticatedAdminGardesRoute
   '/_authenticated/admin/medicaments': typeof AuthenticatedAdminMedicamentsRoute
@@ -169,13 +197,16 @@ export interface FileRouteTypes {
     | '/'
     | '/admin-connexion'
     | '/auth'
+    | '/connexion-personnel'
     | '/reset-password'
     | '/admin'
     | '/espace-pharmacien'
+    | '/personnel'
     | '/medicaments/$id'
     | '/pharmacies/$id'
     | '/medicaments/'
     | '/pharmacies/'
+    | '/admin/calendrier'
     | '/admin/demandes'
     | '/admin/gardes'
     | '/admin/medicaments'
@@ -186,12 +217,15 @@ export interface FileRouteTypes {
     | '/'
     | '/admin-connexion'
     | '/auth'
+    | '/connexion-personnel'
     | '/reset-password'
     | '/espace-pharmacien'
+    | '/personnel'
     | '/medicaments/$id'
     | '/pharmacies/$id'
     | '/medicaments'
     | '/pharmacies'
+    | '/admin/calendrier'
     | '/admin/demandes'
     | '/admin/gardes'
     | '/admin/medicaments'
@@ -203,13 +237,16 @@ export interface FileRouteTypes {
     | '/_authenticated'
     | '/admin-connexion'
     | '/auth'
+    | '/connexion-personnel'
     | '/reset-password'
     | '/_authenticated/admin'
     | '/_authenticated/espace-pharmacien'
+    | '/_authenticated/personnel'
     | '/medicaments/$id'
     | '/pharmacies/$id'
     | '/medicaments/'
     | '/pharmacies/'
+    | '/_authenticated/admin/calendrier'
     | '/_authenticated/admin/demandes'
     | '/_authenticated/admin/gardes'
     | '/_authenticated/admin/medicaments'
@@ -222,6 +259,7 @@ export interface RootRouteChildren {
   AuthenticatedRouteRoute: typeof AuthenticatedRouteRouteWithChildren
   AdminConnexionRoute: typeof AdminConnexionRoute
   AuthRoute: typeof AuthRoute
+  ConnexionPersonnelRoute: typeof ConnexionPersonnelRoute
   ResetPasswordRoute: typeof ResetPasswordRoute
   MedicamentsIdRoute: typeof MedicamentsIdRoute
   PharmaciesIdRoute: typeof PharmaciesIdRoute
@@ -259,6 +297,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/connexion-personnel': {
+      id: '/connexion-personnel'
+      path: '/connexion-personnel'
+      fullPath: '/connexion-personnel'
+      preLoaderRoute: typeof ConnexionPersonnelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/reset-password': {
       id: '/reset-password'
       path: '/reset-password'
@@ -278,6 +323,13 @@ declare module '@tanstack/react-router' {
       path: '/espace-pharmacien'
       fullPath: '/espace-pharmacien'
       preLoaderRoute: typeof AuthenticatedEspacePharmacienRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/personnel': {
+      id: '/_authenticated/personnel'
+      path: '/personnel'
+      fullPath: '/personnel'
+      preLoaderRoute: typeof AuthenticatedPersonnelRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/medicaments/': {
@@ -315,6 +367,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedAdminIndexRouteImport
       parentRoute: typeof AuthenticatedAdminRoute
     }
+    '/_authenticated/admin/calendrier': {
+      id: '/_authenticated/admin/calendrier'
+      path: '/calendrier'
+      fullPath: '/admin/calendrier'
+      preLoaderRoute: typeof AuthenticatedAdminCalendrierRouteImport
+      parentRoute: typeof AuthenticatedAdminRoute
+    }
     '/_authenticated/admin/demandes': {
       id: '/_authenticated/admin/demandes'
       path: '/demandes'
@@ -347,6 +406,7 @@ declare module '@tanstack/react-router' {
 }
 
 interface AuthenticatedAdminRouteChildren {
+  AuthenticatedAdminCalendrierRoute: typeof AuthenticatedAdminCalendrierRoute
   AuthenticatedAdminDemandesRoute: typeof AuthenticatedAdminDemandesRoute
   AuthenticatedAdminGardesRoute: typeof AuthenticatedAdminGardesRoute
   AuthenticatedAdminMedicamentsRoute: typeof AuthenticatedAdminMedicamentsRoute
@@ -355,6 +415,7 @@ interface AuthenticatedAdminRouteChildren {
 }
 
 const AuthenticatedAdminRouteChildren: AuthenticatedAdminRouteChildren = {
+  AuthenticatedAdminCalendrierRoute: AuthenticatedAdminCalendrierRoute,
   AuthenticatedAdminDemandesRoute: AuthenticatedAdminDemandesRoute,
   AuthenticatedAdminGardesRoute: AuthenticatedAdminGardesRoute,
   AuthenticatedAdminMedicamentsRoute: AuthenticatedAdminMedicamentsRoute,
@@ -368,11 +429,13 @@ const AuthenticatedAdminRouteWithChildren =
 interface AuthenticatedRouteRouteChildren {
   AuthenticatedAdminRoute: typeof AuthenticatedAdminRouteWithChildren
   AuthenticatedEspacePharmacienRoute: typeof AuthenticatedEspacePharmacienRoute
+  AuthenticatedPersonnelRoute: typeof AuthenticatedPersonnelRoute
 }
 
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
   AuthenticatedAdminRoute: AuthenticatedAdminRouteWithChildren,
   AuthenticatedEspacePharmacienRoute: AuthenticatedEspacePharmacienRoute,
+  AuthenticatedPersonnelRoute: AuthenticatedPersonnelRoute,
 }
 
 const AuthenticatedRouteRouteWithChildren =
@@ -383,6 +446,7 @@ const rootRouteChildren: RootRouteChildren = {
   AuthenticatedRouteRoute: AuthenticatedRouteRouteWithChildren,
   AdminConnexionRoute: AdminConnexionRoute,
   AuthRoute: AuthRoute,
+  ConnexionPersonnelRoute: ConnexionPersonnelRoute,
   ResetPasswordRoute: ResetPasswordRoute,
   MedicamentsIdRoute: MedicamentsIdRoute,
   PharmaciesIdRoute: PharmaciesIdRoute,

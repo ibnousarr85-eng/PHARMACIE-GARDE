@@ -14,6 +14,217 @@ export type Database = {
   }
   public: {
     Tables: {
+      clinic_members: {
+        Row: {
+          clinic_id: string
+          created_at: string
+          display_name: string
+          id: string
+          status: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          clinic_id: string
+          created_at?: string
+          display_name: string
+          id?: string
+          status?: string
+          user_id: string
+        }
+        Update: {
+          clinic_id?: string
+          created_at?: string
+          display_name?: string
+          id?: string
+          status?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "clinic_members_clinic_id_fkey"
+            columns: ["clinic_id"]
+            isOneToOne: false
+            referencedRelation: "clinics"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      clinic_pharmacies: {
+        Row: {
+          clinic_id: string
+          pharmacy_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          clinic_id: string
+          pharmacy_id: string
+        }
+        Update: {
+          clinic_id?: string
+          pharmacy_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "clinic_pharmacies_clinic_id_fkey"
+            columns: ["clinic_id"]
+            isOneToOne: false
+            referencedRelation: "clinics"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "clinic_pharmacies_pharmacy_id_fkey"
+            columns: ["pharmacy_id"]
+            isOneToOne: false
+            referencedRelation: "pharmacies"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      clinic_shift_swaps: {
+        Row: {
+          clinic_id: string
+          created_at: string
+          id: string
+          initiator_accepted_at: string
+          initiator_id: string
+          offered_shift_id: string
+          recipient_accepted_at: string | null
+          recipient_id: string
+          requested_shift_id: string
+          reviewed_at: string | null
+          reviewed_by: string | null
+          status: string
+        }
+        ComputedFields: never
+        Insert: {
+          clinic_id: string
+          created_at?: string
+          id?: string
+          initiator_accepted_at?: string
+          initiator_id: string
+          offered_shift_id: string
+          recipient_accepted_at?: string | null
+          recipient_id: string
+          requested_shift_id: string
+          reviewed_at?: string | null
+          reviewed_by?: string | null
+          status?: string
+        }
+        Update: {
+          clinic_id?: string
+          created_at?: string
+          id?: string
+          initiator_accepted_at?: string
+          initiator_id?: string
+          offered_shift_id?: string
+          recipient_accepted_at?: string | null
+          recipient_id?: string
+          requested_shift_id?: string
+          reviewed_at?: string | null
+          reviewed_by?: string | null
+          status?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "clinic_shift_swaps_clinic_id_fkey"
+            columns: ["clinic_id"]
+            isOneToOne: false
+            referencedRelation: "clinics"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "clinic_shift_swaps_initiator_id_fkey"
+            columns: ["initiator_id"]
+            isOneToOne: false
+            referencedRelation: "clinic_members"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "clinic_shift_swaps_offered_shift_id_fkey"
+            columns: ["offered_shift_id"]
+            isOneToOne: false
+            referencedRelation: "clinic_shifts"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "clinic_shift_swaps_recipient_id_fkey"
+            columns: ["recipient_id"]
+            isOneToOne: false
+            referencedRelation: "clinic_members"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "clinic_shift_swaps_requested_shift_id_fkey"
+            columns: ["requested_shift_id"]
+            isOneToOne: false
+            referencedRelation: "clinic_shifts"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      clinic_shifts: {
+        Row: {
+          clinic_id: string
+          created_at: string
+          ends_at: string
+          id: string
+          member_id: string
+          starts_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          clinic_id: string
+          created_at?: string
+          ends_at: string
+          id?: string
+          member_id: string
+          starts_at: string
+        }
+        Update: {
+          clinic_id?: string
+          created_at?: string
+          ends_at?: string
+          id?: string
+          member_id?: string
+          starts_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "clinic_shifts_clinic_id_fkey"
+            columns: ["clinic_id"]
+            isOneToOne: false
+            referencedRelation: "clinics"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "clinic_shifts_member_id_fkey"
+            columns: ["member_id"]
+            isOneToOne: false
+            referencedRelation: "clinic_members"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      clinics: {
+        Row: {
+          created_at: string
+          id: string
+          name: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          id?: string
+          name: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          name?: string
+        }
+        Relationships: []
+      }
       duty_rotations: {
         Row: {
           checked_at: string | null
@@ -378,6 +589,49 @@ export type Database = {
           },
         ]
       }
+      pharmacy_notifications: {
+        Row: {
+          created_at: string
+          id: string
+          message: string
+          pharmacy_id: string
+          read_at: string | null
+          swap_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          id?: string
+          message: string
+          pharmacy_id: string
+          read_at?: string | null
+          swap_id: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          message?: string
+          pharmacy_id?: string
+          read_at?: string | null
+          swap_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "pharmacy_notifications_pharmacy_id_fkey"
+            columns: ["pharmacy_id"]
+            isOneToOne: false
+            referencedRelation: "pharmacies"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "pharmacy_notifications_swap_id_fkey"
+            columns: ["swap_id"]
+            isOneToOne: false
+            referencedRelation: "clinic_shift_swaps"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       pharmacy_requests: {
         Row: {
           address: string | null
@@ -571,8 +825,29 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      admin_create_clinic: {
+        Args: { p_name: string; p_pharmacy_ids: string[] }
+        Returns: string
+      }
+      admin_create_clinic_shift: {
+        Args: {
+          p_clinic_id: string
+          p_ends_at: string
+          p_member_id: string
+          p_starts_at: string
+        }
+        Returns: string
+      }
       admin_delete_duty: { Args: { p_id: string }; Returns: undefined }
       admin_delete_pharmacy: { Args: { p_id: string }; Returns: undefined }
+      admin_review_clinic_member: {
+        Args: { p_approve: boolean; p_id: string }
+        Returns: undefined
+      }
+      admin_review_clinic_swap: {
+        Args: { p_approve: boolean; p_id: string }
+        Returns: undefined
+      }
       admin_save_directory: {
         Args: { p_data: Json; p_id: string }
         Returns: string
@@ -646,6 +921,7 @@ export type Database = {
         }
         Returns: boolean
       }
+      my_clinic_ids: { Args: Record<PropertyKey, never>; Returns: string[] }
       nearest_pharmacies: {
         Args: {
           p_lat: number
@@ -743,6 +1019,19 @@ export type Database = {
           department: string
           region: string
         }[]
+      }
+      read_pharmacy_notification: { Args: { p_id: string }; Returns: undefined }
+      request_clinic_membership: {
+        Args: { p_clinic_id: string; p_name: string }
+        Returns: undefined
+      }
+      request_clinic_swap: {
+        Args: { p_offered_id: string; p_requested_id: string }
+        Returns: string
+      }
+      respond_clinic_swap: {
+        Args: { p_action: string; p_id: string }
+        Returns: undefined
       }
       review_pharmacy_request: {
         Args: { p_approve: boolean; p_note?: string; p_request_id: string }

@@ -35,3 +35,4 @@
 - AdminPageGuide provides editorial guidance for management pages; dashboard period filters scope incoming requests only, while duty and directory figures remain current.
 - Admin medicine management uses the existing medicines table with role-based RLS; block deletion of medicines referenced by real or demo stocks to preserve declarations.
 - All admin child pages inherit decorative sky-blue shapes from AdminLayout, avoiding duplicated page backgrounds.
+- Internal clinic calendars use approved clinic_members memberships, immutable shift times and transactional RPCs for two-party swaps plus admin review; pharmacy_notifications are owner-private and generated in the approval transaction, never altering public duty_rotations.

@@ -70,3 +70,10 @@
 - [x] Ajouter les 34 rotations du 21 au 28 décembre inclus avec source et vérification du 21 décembre à 08:04 UTC ; les 110 anciennes rotations sont conservées.
 - [x] Vérifier les 34 résultats publics, le 28 inclus, le 29 exclu et la période précédente dans le navigateur ; neuf tests ciblés et contrôle du projet réussis.
 - [ ] Rattacher les 85 autres publications — en attente de correspondances certaines avec les fiches existantes.
+
+## Planning interne des cliniques
+- [x] Créer adhésions validées, nuits et échanges atomiques avec notifications privées aux pharmacies liées ; préserver les 144 rotations DIMO.
+- [x] Ajouter calendrier admin, connexion et espace personnel, et boîte de notifications des pharmaciens.
+- [ ] Tester les droits, le double accord, l'approbation, les conflits et les notifications ; vérifier les écrans.
+
+- [ ] Mise en service des cliniques — attend leurs noms réels, les pharmacies destinataires et les inscriptions du personnel confirmées par e-mail ; configuration disponible dans Cliniques. Réception dans l’espace d’un vrai propriétaire pharmacien et confirmation d’e-mail à vérifier lors de la mise en service.

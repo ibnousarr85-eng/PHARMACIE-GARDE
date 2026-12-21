@@ -26,6 +26,7 @@ const MENU = [
   { to: "/admin/gardes", label: "Gardes", hint: "Planning", icon: CalendarClock },
   { to: "/admin/demandes", label: "Demandes", hint: "À traiter", icon: Inbox },
   { to: "/admin/medicaments", label: "Médicaments", hint: "Catalogue", icon: Pill },
+  { to: "/admin/calendrier", label: "Cliniques", hint: "Nuits et échanges", icon: CalendarClock },
 ] as const;
 
 function AdminLayout() {

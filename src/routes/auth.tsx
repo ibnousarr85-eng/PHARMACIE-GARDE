@@ -1,4 +1,4 @@
-import { createFileRoute, useNavigate } from "@tanstack/react-router";
+import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { toast } from "sonner";
 import { AppShell, BackLink } from "@/components/garde/AppShell";
@@ -73,6 +73,7 @@ function AuthPage() {
   return (
     <AppShell size="narrow">
       <BackLink to="/" />
+      <Link to="/connexion-personnel" className="mt-4 text-sm font-semibold text-primary">Personnel de clinique : connexion au planning →</Link>
       <h1 className="mt-3 text-[28px] font-extrabold tracking-tight text-foreground">Espace pharmacien</h1>
       <p className="mb-6 text-muted-foreground">
         {mode === "signin" ? "Connectez-vous pour mettre à jour votre stock et votre garde." : "Créez votre compte pharmacien."}

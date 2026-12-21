@@ -85,6 +85,13 @@
       "when": 1797323977771,
       "tag": "0011_optimize_medicine_admin_permissions",
       "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1797857181987,
+      "tag": "0012_clinic_night_shift_calendar",
+      "breakpoints": true
     }
   ]
 }

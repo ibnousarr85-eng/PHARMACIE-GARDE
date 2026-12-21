@@ -16,6 +16,7 @@ import { medicineSearchQuery, nearbyPharmaciesQuery, pharmacyStockQuery } from "
 import { formatDistance } from "@/lib/format";
 import type { Tables, TablesInsert } from "@/integrations/supabase/types";
 import { useIsAdmin } from "@/lib/admin";
+import { PharmacyNotifications } from "@/components/garde/PharmacyNotifications";
 
 export const Route = createFileRoute("/_authenticated/espace-pharmacien")({
   head: () => ({
@@ -80,6 +81,8 @@ function Dashboard() {
       </div>
       <h1 className="mt-3 text-[28px] font-extrabold tracking-tight text-foreground">Espace pharmacien</h1>
       <p className="mb-5 truncate text-sm text-muted-foreground">{user.email}</p>
+      <Link to="/personnel" className="mb-5 text-sm font-semibold text-primary">Personnel de clinique : consulter mon planning →</Link>
+      {pharmacy && <PharmacyNotifications userId={user.id} />}
 
       {isAdmin && (
         <Link
